@@ -1,0 +1,602 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-02",
+  "verification_statuses": {
+    "official_page_reviewed": "已读官网或上游文档，具体范围见 note",
+    "repo_accessible": "上游仓库可访问，未测试",
+    "source_only": "仅来源提及，官网未核验"
+  },
+  "resources": [
+    {
+      "id": "scrolltide",
+      "name": "Scrolltide",
+      "url": "https://scrolltide.co/",
+      "kind": "website",
+      "categories": [
+        "inspiration",
+        "ai-workflow"
+      ],
+      "source_ids": [
+        "S01",
+        "S04"
+      ],
+      "description": "网页模板与设计提示词参考。",
+      "verification": {
+        "status": "source_only",
+        "checked_at": "2026-12-02",
+        "note": "已读原帖及作者回复，官网正文未成功读取。"
+      }
+    },
+    {
+      "id": "scroll-shaders",
+      "name": "Scroll Shaders",
+      "url": "https://scrollshaders.com/",
+      "kind": "website",
+      "categories": [
+        "inspiration",
+        "motion"
+      ],
+      "source_ids": [
+        "S01"
+      ],
+      "description": "WebGL 背景与着色器组件素材。",
+      "verification": {
+        "status": "official_page_reviewed",
+        "checked_at": "2026-12-02",
+        "note": "已读官网，包含付费下载内容；未运行素材。"
+      }
+    },
+    {
+      "id": "footer-design",
+      "name": "Footer Design",
+      "url": "https://www.footer.design/",
+      "kind": "website",
+      "categories": [
+        "inspiration"
+      ],
+      "source_ids": [
+        "S01"
+      ],
+      "description": "页脚设计案例画廊。",
+      "verification": {
+        "status": "official_page_reviewed",
+        "checked_at": "2026-12-02"
+      }
+    },
+    {
+      "id": "cta-gallery",
+      "name": "CTA Gallery",
+      "url": "https://www.cta.gallery/",
+      "kind": "website",
+      "categories": [
+        "inspiration"
+      ],
+      "source_ids": [
+        "S01"
+      ],
+      "description": "按钮、表单和订阅等 CTA 案例。",
+      "verification": {
+        "status": "official_page_reviewed",
+        "checked_at": "2026-12-02"
+      }
+    },
+    {
+      "id": "refero-styles",
+      "name": "Refero Styles",
+      "url": "https://styles.refero.design/",
+      "kind": "website",
+      "categories": [
+        "inspiration",
+        "ai-workflow"
+      ],
+      "source_ids": [
+        "S01"
+      ],
+      "description": "网站风格与 AI 可读 DESIGN.md 参考。",
+      "verification": {
+        "status": "official_page_reviewed",
+        "checked_at": "2026-12-02"
+      }
+    },
+    {
+      "id": "beautiful-ui",
+      "name": "Beautiful UI",
+      "url": "https://www.beautifului.dev/",
+      "kind": "website",
+      "categories": [
+        "components"
+      ],
+      "source_ids": [
+        "S05"
+      ],
+      "description": "面向 AI 交互的聊天、思考状态与人工审批组件资源。",
+      "verification": {
+        "status": "official_page_reviewed",
+        "checked_at": "2026-12-02",
+        "note": "已读官网首页标题与简介；具体组件和技术栈未核验。"
+      }
+    },
+    {
+      "id": "beui",
+      "name": "beUI",
+      "url": "https://beui.dev/",
+      "kind": "website",
+      "categories": [
+        "components",
+        "motion"
+      ],
+      "source_ids": [
+        "S05"
+      ],
+      "description": "动效组件与 Agent 接入资源。",
+      "verification": {
+        "status": "official_page_reviewed",
+        "checked_at": "2026-12-02"
+      }
+    },
+    {
+      "id": "rare-ui",
+      "name": "Rare UI",
+      "url": "https://www.rareui.com/",
+      "kind": "website",
+      "categories": [
+        "components",
+        "motion"
+      ],
+      "source_ids": [
+        "S05"
+      ],
+      "description": "React 动效组件资源。",
+      "verification": {
+        "status": "official_page_reviewed",
+        "checked_at": "2026-12-02"
+      }
+    },
+    {
+      "id": "transitions",
+      "name": "Transitions",
+      "url": "https://transitions.dev/",
+      "kind": "website",
+      "categories": [
+        "components",
+        "motion",
+        "ai-workflow"
+      ],
+      "source_ids": [
+        "S05"
+      ],
+      "description": "转场参考与动效工作流资源。",
+      "verification": {
+        "status": "official_page_reviewed",
+        "checked_at": "2026-12-02",
+        "note": "已读官网，包含付费内容。"
+      }
+    },
+    {
+      "id": "shadcn-ui",
+      "name": "shadcn/ui",
+      "url": "https://github.com/shadcn-ui/ui",
+      "kind": "repository",
+      "categories": [
+        "components",
+        "tools"
+      ],
+      "source_ids": [
+        "S05",
+        "S10"
+      ],
+      "description": "可定制组件与设计系统基础。",
+      "verification": {
+        "status": "official_page_reviewed",
+        "checked_at": "2026-12-02",
+        "note": "已读官网 https://ui.shadcn.com/，上游仓库可访问。"
+      }
+    },
+    {
+      "id": "canvas-design",
+      "name": "Canvas Design",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
+      "kind": "skill",
+      "categories": [
+        "ai-workflow"
+      ],
+      "source_ids": [
+        "S09"
+      ],
+      "description": "静态视觉与画布设计 Skill。",
+      "verification": {
+        "status": "official_page_reviewed",
+        "checked_at": "2026-12-02"
+      }
+    },
+    {
+      "id": "unslop",
+      "name": "Unslop",
+      "url": "https://github.com/heydamir/unslop",
+      "kind": "repository",
+      "categories": [
+        "ai-workflow"
+      ],
+      "source_ids": [
+        "S09"
+      ],
+      "description": "改善 AI 生成界面的设计工作流参考。",
+      "verification": {
+        "status": "official_page_reviewed",
+        "checked_at": "2026-12-02"
+      }
+    },
+    {
+      "id": "hallmark",
+      "name": "Hallmark",
+      "url": "https://github.com/nutlope/hallmark",
+      "kind": "repository",
+      "categories": [
+        "ai-workflow"
+      ],
+      "source_ids": [
+        "S09"
+      ],
+      "description": "面向 Web 界面设计的 Skill 资源。",
+      "verification": {
+        "status": "official_page_reviewed",
+        "checked_at": "2026-12-02"
+      }
+    },
+    {
+      "id": "awesome-design-md",
+      "name": "Awesome DESIGN.md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "kind": "collection",
+      "categories": [
+        "ai-workflow",
+        "inspiration"
+      ],
+      "source_ids": [
+        "S09"
+      ],
+      "description": "第三方整理的 DESIGN.md 资源集合。",
+      "verification": {
+        "status": "official_page_reviewed",
+        "checked_at": "2026-12-02"
+      }
+    },
+    {
+      "id": "ui-ux-pro-max",
+      "name": "UI/UX Pro Max",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "kind": "skill",
+      "categories": [
+        "ai-workflow",
+        "tools"
+      ],
+      "source_ids": [
+        "S09",
+        "S10"
+      ],
+      "description": "UI/UX 设计知识与 Agent 工作流资源。",
+      "verification": {
+        "status": "official_page_reviewed",
+        "checked_at": "2026-12-02",
+        "note": "原帖 S10 的 https://github.com/nextlevelbuild/ui-ux-pro-max 返回 404；依据上游 README 与项目元数据纠正。"
+      }
+    },
+    {
+      "id": "emil-skills",
+      "name": "Emil Kowalski Skills",
+      "url": "https://github.com/emilkowalski/skills",
+      "kind": "collection",
+      "categories": [
+        "ai-workflow",
+        "motion"
+      ],
+      "source_ids": [
+        "S09"
+      ],
+      "description": "Web UI 与动效设计工作流参考。",
+      "verification": {
+        "status": "official_page_reviewed",
+        "checked_at": "2026-12-02"
+      }
+    },
+    {
+      "id": "penpot",
+      "name": "Penpot",
+      "url": "https://github.com/penpot/penpot",
+      "kind": "repository",
+      "categories": [
+        "tools"
+      ],
+      "source_ids": [
+        "S10"
+      ],
+      "description": "设计与原型工具。",
+      "verification": {
+        "status": "repo_accessible",
+        "checked_at": "2026-12-02",
+        "note": "GitHub 官方 API 返回 200，未安装或测试。"
+      }
+    },
+    {
+      "id": "radix-ui",
+      "name": "Radix UI",
+      "url": "https://github.com/radix-ui/primitives",
+      "kind": "repository",
+      "categories": [
+        "components",
+        "tools"
+      ],
+      "source_ids": [
+        "S10"
+      ],
+      "description": "可访问组件基础。",
+      "verification": {
+        "status": "repo_accessible",
+        "checked_at": "2026-12-02",
+        "note": "GitHub 官方 API 返回 200，未安装或测试。"
+      }
+    },
+    {
+      "id": "tailwind-css",
+      "name": "Tailwind CSS",
+      "url": "https://github.com/tailwindlabs/tailwindcss",
+      "kind": "repository",
+      "categories": [
+        "tools"
+      ],
+      "source_ids": [
+        "S10"
+      ],
+      "description": "CSS 框架。",
+      "verification": {
+        "status": "repo_accessible",
+        "checked_at": "2026-12-02",
+        "note": "GitHub 官方 API 返回 200，未安装或测试。"
+      }
+    },
+    {
+      "id": "lucide",
+      "name": "Lucide",
+      "url": "https://github.com/lucide-icons/lucide",
+      "kind": "repository",
+      "categories": [
+        "tools"
+      ],
+      "source_ids": [
+        "S10"
+      ],
+      "description": "图标资源。",
+      "verification": {
+        "status": "repo_accessible",
+        "checked_at": "2026-12-02",
+        "note": "GitHub 官方 API 返回 200，未安装或测试。"
+      }
+    },
+    {
+      "id": "motion",
+      "name": "Motion",
+      "url": "https://github.com/motiondivision/motion",
+      "kind": "repository",
+      "categories": [
+        "motion",
+        "tools"
+      ],
+      "source_ids": [
+        "S10"
+      ],
+      "description": "界面动画库。",
+      "verification": {
+        "status": "repo_accessible",
+        "checked_at": "2026-12-02",
+        "note": "GitHub 官方 API 返回 200，未安装或测试。"
+      }
+    },
+    {
+      "id": "magic-ui",
+      "name": "Magic UI",
+      "url": "https://github.com/magicuidesign/magicui",
+      "kind": "repository",
+      "categories": [
+        "components",
+        "motion",
+        "tools"
+      ],
+      "source_ids": [
+        "S10"
+      ],
+      "description": "动效组件资源。",
+      "verification": {
+        "status": "repo_accessible",
+        "checked_at": "2026-12-02",
+        "note": "GitHub 官方 API 返回 200，未安装或测试。"
+      }
+    },
+    {
+      "id": "floating-ui",
+      "name": "Floating UI",
+      "url": "https://github.com/floating-ui/floating-ui",
+      "kind": "repository",
+      "categories": [
+        "components",
+        "tools"
+      ],
+      "source_ids": [
+        "S10"
+      ],
+      "description": "浮层定位与交互基础。",
+      "verification": {
+        "status": "repo_accessible",
+        "checked_at": "2026-12-02",
+        "note": "GitHub 官方 API 返回 200，未安装或测试。"
+      }
+    },
+    {
+      "id": "cmdk",
+      "name": "cmdk",
+      "url": "https://github.com/dip/cmdk",
+      "kind": "repository",
+      "categories": [
+        "components",
+        "tools"
+      ],
+      "source_ids": [
+        "S10"
+      ],
+      "description": "命令菜单组件。",
+      "verification": {
+        "status": "repo_accessible",
+        "checked_at": "2026-12-02",
+        "note": "GitHub 官方 API 返回 200，未安装或测试。"
+      }
+    },
+    {
+      "id": "sonner",
+      "name": "Sonner",
+      "url": "https://github.com/emilkowalski/sonner",
+      "kind": "repository",
+      "categories": [
+        "components",
+        "tools"
+      ],
+      "source_ids": [
+        "S10"
+      ],
+      "description": "Toast 通知组件。",
+      "verification": {
+        "status": "repo_accessible",
+        "checked_at": "2026-12-02",
+        "note": "GitHub 官方 API 返回 200，未安装或测试。"
+      }
+    },
+    {
+      "id": "embla-carousel",
+      "name": "Embla Carousel",
+      "url": "https://github.com/davidjerleke/embla-carousel",
+      "kind": "repository",
+      "categories": [
+        "components",
+        "tools"
+      ],
+      "source_ids": [
+        "S10"
+      ],
+      "description": "轮播组件。",
+      "verification": {
+        "status": "repo_accessible",
+        "checked_at": "2026-12-02",
+        "note": "GitHub 官方 API 返回 200，未安装或测试。"
+      }
+    },
+    {
+      "id": "dnd-kit",
+      "name": "dnd kit",
+      "url": "https://github.com/clauderic/dnd-kit",
+      "kind": "repository",
+      "categories": [
+        "components",
+        "tools"
+      ],
+      "source_ids": [
+        "S10"
+      ],
+      "description": "拖拽工具。",
+      "verification": {
+        "status": "repo_accessible",
+        "checked_at": "2026-12-02",
+        "note": "GitHub 官方 API 返回 200，未安装或测试。"
+      }
+    },
+    {
+      "id": "recharts",
+      "name": "Recharts",
+      "url": "https://github.com/recharts/recharts",
+      "kind": "repository",
+      "categories": [
+        "data-visualization",
+        "tools"
+      ],
+      "source_ids": [
+        "S10"
+      ],
+      "description": "图表组件库。",
+      "verification": {
+        "status": "repo_accessible",
+        "checked_at": "2026-12-02",
+        "note": "GitHub 官方 API 返回 200，未安装或测试。"
+      }
+    },
+    {
+      "id": "storybook",
+      "name": "Storybook",
+      "url": "https://github.com/storybookjs/storybook",
+      "kind": "repository",
+      "categories": [
+        "tools"
+      ],
+      "source_ids": [
+        "S10"
+      ],
+      "description": "组件开发、文档与测试工具。",
+      "verification": {
+        "status": "repo_accessible",
+        "checked_at": "2026-12-02",
+        "note": "GitHub 官方 API 返回 200，未安装或测试。"
+      }
+    },
+    {
+      "id": "axe-core",
+      "name": "axe-core",
+      "url": "https://github.com/dequelabs/axe-core",
+      "kind": "repository",
+      "categories": [
+        "tools"
+      ],
+      "source_ids": [
+        "S10"
+      ],
+      "description": "可访问性检测引擎。",
+      "verification": {
+        "status": "repo_accessible",
+        "checked_at": "2026-12-02",
+        "note": "GitHub 官方 API 返回 200，未安装或测试。"
+      }
+    },
+    {
+      "id": "playwright",
+      "name": "Playwright",
+      "url": "https://github.com/microsoft/playwright",
+      "kind": "repository",
+      "categories": [
+        "tools"
+      ],
+      "source_ids": [
+        "S10"
+      ],
+      "description": "浏览器测试工具。",
+      "verification": {
+        "status": "repo_accessible",
+        "checked_at": "2026-12-02",
+        "note": "GitHub 官方 API 返回 200，未安装或测试。"
+      }
+    },
+    {
+      "id": "app-animation-tutorial",
+      "name": "连续过渡动画教程",
+      "url": "https://zacharyzhang.com/blog/app-animation",
+      "kind": "article",
+      "categories": [
+        "motion",
+        "ai-workflow"
+      ],
+      "source_ids": [
+        "S03"
+      ],
+      "description": "跨平台界面连续过渡的分析与实现思路。",
+      "verification": {
+        "status": "official_page_reviewed",
+        "checked_at": "2026-12-02",
+        "note": "博客地址由作者给出；本次已读同作者 X 文章 https://x.com/ZacharyZhang/status/2127945353873768523，博客正文未成功读取。"
+      }
+    }
+  ]
+}
