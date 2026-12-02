@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-02",
+  "origin_note": "以下三套配色均为原创编辑内容，不来自 S08 图片。",
+  "calculation": {
+    "color_space": "sRGB",
+    "method": "WCAG 2.2 relative luminance; contrast = (lighter luminance + 0.05) / (darker luminance + 0.05)",
+    "channel_linearization": "For normalized sRGB channel c: c / 12.92 if c <= 0.04045; otherwise ((c + 0.055) / 1.055) ** 2.4",
+    "luminance_coefficients": {
+      "red": 0.2126,
+      "green": 0.7152,
+      "blue": 0.0722
+    },
+    "comparison_uses_unrounded_ratio": true,
+    "stored_ratio_decimal_places": 4,
+    "sources": [
+      "https://www.w3.org/TR/WCAG22/#dfn-relative-luminance",
+      "https://www.w3.org/TR/WCAG22/#dfn-contrast-ratio",
+      "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"
+    ]
+  },
+  "palettes": [
+    {
+      "id": "calm-light",
+      "name": "浅色冷静",
+      "origin": "editorial",
+      "description": "中性偏冷的浅色界面，适合作为管理工具和任务页面的编辑起点。",
+      "tokens": {
+        "background": "#F5F7FB",
+        "surface": "#FFFFFF",
+        "text": "#172033",
+        "muted": "#526078",
+        "accent": "#2355C7",
+        "on_accent": "#FFFFFF",
+        "border": "#D6DDE8"
+      },
+      "contrasts": [
+        {
+          "foreground_token": "text",
+          "background_token": "background",
+          "foreground": "#172033",
+          "background": "#F5F7FB",
+          "ratio": 15.1683,
+          "minimum": 4.5,
+          "passes": true
+        },
+        {
+          "foreground_token": "text",
+          "background_token": "surface",
+          "foreground": "#172033",
+          "background": "#FFFFFF",
+          "ratio": 16.2685,
+          "minimum": 4.5,
+          "passes": true
+        },
+        {
+          "foreground_token": "muted",
+          "background_token": "surface",
+          "foreground": "#526078",
+          "background": "#FFFFFF",
+          "ratio": 6.3576,
+          "minimum": 4.5,
+          "passes": true
+        },
+        {
+          "foreground_token": "on_accent",
+          "background_token": "accent",
+          "foreground": "#FFFFFF",
+          "background": "#2355C7",
+          "ratio": 6.5716,
+          "minimum": 4.5,
+          "passes": true
+        }
+      ],
+      "usage_notes": [
+        "本套颜色为 UI Atlas 原创编辑示例，不是从 S08 配色长图提取或转录。",
+        "border 用于装饰分隔；若用于识别控件或状态，需按实际相邻颜色另验非文字对比度。",
+        "仅检查所列四对不透明 sRGB 色值；悬停、聚焦、禁用、图片背景、透明叠层及语义状态色需结合实际界面验证。"
+      ]
+    },
+    {
+      "id": "warm-reading",
+      "name": "暖色阅读",
+      "origin": "editorial",
+      "description": "低饱和暖色阅读面，适合作为知识库与内容产品的编辑起点。",
+      "tokens": {
+        "background": "#F8F4EB",
+        "surface": "#FFFCF5",
+        "text": "#2B261F",
+        "muted": "#6D6255",
+        "accent": "#875128",
+        "on_accent": "#FFFFFF",
+        "border": "#D9CEBB"
+      },
+      "contrasts": [
+        {
+          "foreground_token": "text",
+          "background_token": "background",
+          "foreground": "#2B261F",
+          "background": "#F8F4EB",
+          "ratio": 13.6676,
+          "minimum": 4.5,
+          "passes": true
+        },
+        {
+          "foreground_token": "text",
+          "background_token": "surface",
+          "foreground": "#2B261F",
+          "background": "#FFFCF5",
+          "ratio": 14.6417,
+          "minimum": 4.5,
+          "passes": true
+        },
+        {
+          "foreground_token": "muted",
+          "background_token": "surface",
+          "foreground": "#6D6255",
+          "background": "#FFFCF5",
+          "ratio": 5.8083,
+          "minimum": 4.5,
+          "passes": true
+        },
+        {
+          "foreground_token": "on_accent",
+          "background_token": "accent",
+          "foreground": "#FFFFFF",
+          "background": "#875128",
+          "ratio": 6.4859,
+          "minimum": 4.5,
+          "passes": true
+        }
+      ],
+      "usage_notes": [
+        "本套颜色为 UI Atlas 原创编辑示例，不是从 S08 配色长图提取或转录。",
+        "border 用于装饰分隔；若用于识别控件或状态，需按实际相邻颜色另验非文字对比度。",
+        "仅检查所列四对不透明 sRGB 色值；悬停、聚焦、禁用、图片背景、透明叠层及语义状态色需结合实际界面验证。"
+      ]
+    },
+    {
+      "id": "dark-workbench",
+      "name": "深色工作台",
+      "origin": "editorial",
+      "description": "深色底面配合可辨的文字与浅蓝强调，适合作为创作和工具界面的编辑起点。",
+      "tokens": {
+        "background": "#10151D",
+        "surface": "#19212C",
+        "text": "#F0F4FA",
+        "muted": "#A6B4C6",
+        "accent": "#8EB4FF",
+        "on_accent": "#13213A",
+        "border": "#38465A"
+      },
+      "contrasts": [
+        {
+          "foreground_token": "text",
+          "background_token": "background",
+          "foreground": "#F0F4FA",
+          "background": "#10151D",
+          "ratio": 16.5868,
+          "minimum": 4.5,
+          "passes": true
+        },
+        {
+          "foreground_token": "text",
+          "background_token": "surface",
+          "foreground": "#F0F4FA",
+          "background": "#19212C",
+          "ratio": 14.6889,
+          "minimum": 4.5,
+          "passes": true
+        },
+        {
+          "foreground_token": "muted",
+          "background_token": "surface",
+          "foreground": "#A6B4C6",
+          "background": "#19212C",
+          "ratio": 7.6938,
+          "minimum": 4.5,
+          "passes": true
+        },
+        {
+          "foreground_token": "on_accent",
+          "background_token": "accent",
+          "foreground": "#13213A",
+          "background": "#8EB4FF",
+          "ratio": 7.7489,
+          "minimum": 4.5,
+          "passes": true
+        }
+      ],
+      "usage_notes": [
+        "本套颜色为 UI Atlas 原创编辑示例，不是从 S08 配色长图提取或转录。",
+        "border 用于装饰分隔；若用于识别控件或状态，需按实际相邻颜色另验非文字对比度。",
+        "仅检查所列四对不透明 sRGB 色值；悬停、聚焦、禁用、图片背景、透明叠层及语义状态色需结合实际界面验证。"
+      ]
+    }
+  ]
+}

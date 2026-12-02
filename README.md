@@ -1,62 +1,67 @@
 # UI Atlas · UI 图谱
 
-面向设计师与 AI 编程实践的中文 UI 知识库。把分散的灵感、组件、配色与动效整理成可检索、可描述、可复用的设计知识。
+**给多个项目反复取用的 UI 想法源。** 从页面、交互、数据和视觉规则中选择合适的想法，组合成每个项目自己的设计说明。
 
-## 从任务出发
+## 直接开始
 
-| 你正在做什么 | 从这里开始 |
+| 入口 | 用法 |
 | --- | --- |
-| 找网页风格、页脚、CTA 或着色器背景参考 | [灵感与网站](docs/inspiration/websites.md) |
-| 为项目挑选现成组件 | [组件资源](docs/components/libraries.md) |
-| 描述页面切换、抽屉、标签与微交互 | [交互与动效](docs/motion/patterns.md) |
-| 给看板选择图表与数字动效 | [数据可视化](docs/data-visualization/patterns.md) |
-| 整理配色并交给 AI 使用 | [配色基础](docs/foundations/color.md) |
-| 找设计 Skill、设计规范和工作流参考 | [AI 设计工作流](docs/ai-workflow/design-skills.md) |
-| 找图标、拖拽、原型、测试等工具 | [开源工具](docs/tools/open-source-tools.md) |
+| [想法目录](ideas/README.md) | 24 张完整卡片；按任务选取，阅读适用边界与项目变体 |
+| [可视浏览页](index.html) | 克隆或下载仓库后双击 `index.html`；搜索、预览、多选并导出完整说明 |
+| [跨项目使用指南](guides/use-in-project.md) | 把选中的想法带到现有项目，沿用该项目的品牌、组件和技术栈 |
+| [项目说明模板](templates/project-brief.md) / [DESIGN.md 模板](templates/DESIGN.md) | 将参考转成明确的页面、状态、参数与验收条件 |
 
-## 怎样使用
+浏览页无构建依赖，可离线打开。GitHub 中点击 HTML 文件会显示源码；本地双击即可使用。
 
-1. 先明确页面任务与约束，例如「后台看板，需要比较月度收入，支持键盘操作」。
-2. 在对应文档里选择模式与参考资源，记录选择理由。
-3. 给 AI 一份包含使用场景、参考链接、已有技术栈、状态变化和验收条件的说明。
-4. 在实际项目中验证后，把结果补回知识条目。
+## 想法可以怎样组合
 
-示例：
+| 项目类型 | 起始方案 |
+| --- | --- |
+| SaaS 后台、运营工具 | [工作台 + 上下文详情 + 指标与目标](recipes/saas-dashboard.md) |
+| 产品介绍、营销页 | [产品叙事 + 对比决策 + 行动层级](recipes/product-landing.md) |
+| 知识库、素材管理器 | [可检索资源库 + 阅读详情 + 命令搜索](recipes/knowledge-library.md) |
+| AI 生成、创作工具 | [AI 工作空间 + 异步反馈 + 可编辑集合](recipes/ai-creation.md) |
+| 内容、会员产品 | [阅读 + 对比决策 + 分步任务](recipes/content-product.md) |
+| 个人记录、习惯工具 | [工作台 + 活动矩阵 + 趋势探索](recipes/personal-tracker.md) |
 
-```text
-任务：为现有订单页增加详情查看。
-参考模式：Side Drawer；让用户保留列表上下文。
-约束：沿用项目的组件和颜色变量，窄屏调整为全屏详情。
-状态：打开、加载、失败、关闭；关闭后恢复列表中的焦点。
-验收：键盘可操作；开启减弱动态效果后仍能理解状态变化。
+每张卡片都有：意图、适用与不适用场景、结构骨架、交互状态、可调参数、三个项目变体、响应式与键盘处理、可复制的 AI brief、验收点及来源。
+
+同一个「上下文详情」想法，可以成为订单侧栏、素材属性面板或知识库引用预览。保留的是上下文规则，内容、视觉和操作由项目决定。
+
+## 导出给另一个项目
+
+需要 Python 3，无第三方依赖。在本仓库根目录执行：
+
+```sh
+python3 scripts/select_ideas.py --list
+python3 scripts/select_ideas.py --query "搜索 资源" --list --limit 4
+python3 scripts/select_ideas.py --ids LAY-03 INT-03 VIS-02 --project "素材管理工具" > UI_BRIEF.md
+python3 scripts/select_ideas.py --recipe ai-creation --project "写作助手" > UI_BRIEF.md
 ```
 
-## 首批内容
+将生成的 `UI_BRIEF.md` 复制到目标项目，补齐用户、任务、真实内容和已有约束。文件包含选中卡片全文与稳定来源链接；让 AI 先解释取舍，再按目标项目的开发流程实现。浏览页也可以完成同样的选择与导出。
 
-2026-12-02 整理：11 个提交链接，按帖子 ID 去重后为 **10 篇来源**；提取并合并为 **32 个资源条目**。Scrolltide、shadcn/ui 和 UI/UX Pro Max 等重复推荐共用资源记录。
+## 来源与配色
 
-- [来源账本](sources/README.md)：原帖、摘要、归档位置、核验边界。
-- [来源数据](data/sources.json)：清理分享参数后的链接与去重次数。
-- [资源数据](data/resources.json)：官网或上游仓库、分类与来源关联，可供后续建站使用。
+累计 **17 个提交链接，去重为 16 篇来源**；其中 6 篇为本轮微信补充资料。另有 **32 个网站、工具与教程资源**，按稳定地址合并重复推荐。
 
-文档中的摘要与使用建议为重新整理；引用保留原作者与链接。帖子里的示例数量、价格和效果承诺不作为本库的长期结论。资源状态分别记录为「官网已读」「上游仓库可访问」或「仅来源提及」，均不代表已在项目中测试。
+- [来源账本](sources/README.md)与[微信补充资料](sources/wechat/README.md)：原始出处、摘要、关联卡片和核验范围。
+- [结构化想法](data/ideas.json)、[资源](data/resources.json)、[来源](data/sources.json)：供程序检索与后续扩展使用。
+- [三套原创语义配色](data/palettes.json)：浅色冷静、暖色阅读、深色工作台；各有四组计算的文字对比度。
+- [来源配色转录](data/source-palettes.json)：已人工读取 S08 首张 Paper 的印刷色值；其余图片尚未完整转录。原创配色与来源转录分别记录。
 
-配色长图尚未转录为色值，演示视频尚未逐帧审阅；相关条目保留来源与待补充内容。
+所有想法卡与示意图均为编辑整理的设计参考。实际项目验证、官网阅读和来源图文审阅分别记录；部分演示视频与图片尚未逐项审阅。微信文章的主观标题保留为原题，未作为色彩历史或效果承诺。
 
-## 持续收录
+## 专题参考
 
-使用[条目模板](templates/entry.md)补充知识，提交前参考[收录说明](CONTRIBUTING.md)。按知识主题组织目录；来源只保留一份，通过链接建立关联。
+[组件资源](docs/components/libraries.md) · [交互动效词典](docs/motion/patterns.md) · [图表词典](docs/data-visualization/patterns.md) · [配色整理](docs/foundations/color.md) · [AI 设计工作流](docs/ai-workflow/design-skills.md) · [网站灵感](docs/inspiration/websites.md) · [开源工具](docs/tools/open-source-tools.md)
 
-```text
-docs/
-  foundations/         配色与视觉基础
-  components/          组件资源
-  motion/              交互与动效
-  data-visualization/  数据与图表
-  ai-workflow/         AI 设计工作流
-  inspiration/         灵感与案例
-  tools/               工具索引
-sources/               来源账本
-data/                  结构化索引
-templates/             收录模板
+## 继续积累
+
+按[收录说明](CONTRIBUTING.md)更新。卡片放入 `ideas/`，索引放入 `data/ideas.json`，可组合的项目方案放入 `recipes/`。修改卡片或数据后运行：
+
+```sh
+python3 scripts/build_gallery.py
 ```
+
+该命令把 Markdown 与索引生成到 `web/catalog.js`；浏览页与命令行共用同一套内容。源码、数据与生成结果一起提交，下载后即可离线浏览。

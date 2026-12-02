@@ -1,0 +1,689 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-02",
+  "categories": {
+    "layout": "布局与页面",
+    "interaction": "交互与状态",
+    "data": "数据表达",
+    "visual": "视觉规则"
+  },
+  "ideas": [
+    {
+      "id": "LAY-01",
+      "title": "产品叙事首屏",
+      "category": "layout",
+      "intent": "用产品价值、证据和一个主要行动组织首次访问。",
+      "tags": [
+        "首屏",
+        "产品",
+        "落地页",
+        "营销",
+        "landing"
+      ],
+      "document": "ideas/layout/product-story.md",
+      "source_ids": [
+        "S01",
+        "S04"
+      ],
+      "resource_ids": [
+        "cta-gallery",
+        "refero-styles"
+      ],
+      "origin": "editorial_synthesis",
+      "status": "reference_design",
+      "updated_at": "2026-12-02"
+    },
+    {
+      "id": "LAY-02",
+      "title": "工作台骨架",
+      "category": "layout",
+      "intent": "稳定导航、工作区与上下文，承载长期使用的工具。",
+      "tags": [
+        "工作台",
+        "后台",
+        "导航",
+        "dashboard",
+        "workspace"
+      ],
+      "document": "ideas/layout/workspace-shell.md",
+      "source_ids": [
+        "S05",
+        "S10",
+        "S12",
+        "S13"
+      ],
+      "resource_ids": [
+        "shadcn-ui",
+        "radix-ui"
+      ],
+      "origin": "editorial_synthesis",
+      "status": "reference_design",
+      "updated_at": "2026-12-02"
+    },
+    {
+      "id": "LAY-03",
+      "title": "可检索资源库",
+      "category": "layout",
+      "intent": "让用户通过搜索、筛选和视图找到目标条目。",
+      "tags": [
+        "搜索",
+        "资源",
+        "知识库",
+        "筛选",
+        "library"
+      ],
+      "document": "ideas/layout/searchable-library.md",
+      "source_ids": [
+        "S01",
+        "S05"
+      ],
+      "resource_ids": [
+        "refero-styles",
+        "shadcn-ui"
+      ],
+      "origin": "editorial_synthesis",
+      "status": "reference_design",
+      "updated_at": "2026-12-02"
+    },
+    {
+      "id": "LAY-04",
+      "title": "AI 工作空间",
+      "category": "layout",
+      "intent": "让输入、生成过程、结果与版本形成清楚的工作闭环。",
+      "tags": [
+        "AI",
+        "聊天",
+        "生成",
+        "助手",
+        "workspace"
+      ],
+      "document": "ideas/layout/ai-workspace.md",
+      "source_ids": [
+        "S05"
+      ],
+      "resource_ids": [
+        "beautiful-ui",
+        "beui"
+      ],
+      "origin": "editorial_synthesis",
+      "status": "reference_design",
+      "updated_at": "2026-12-02"
+    },
+    {
+      "id": "LAY-05",
+      "title": "对比与决策",
+      "category": "layout",
+      "intent": "按同一口径比较选项，帮助用户作出下一步选择。",
+      "tags": [
+        "比较",
+        "决策",
+        "定价",
+        "方案",
+        "comparison"
+      ],
+      "document": "ideas/layout/comparison-decision.md",
+      "source_ids": [
+        "S01"
+      ],
+      "resource_ids": [
+        "cta-gallery"
+      ],
+      "origin": "editorial_synthesis",
+      "status": "reference_design",
+      "updated_at": "2026-12-02"
+    },
+    {
+      "id": "LAY-06",
+      "title": "内容与详情阅读",
+      "category": "layout",
+      "intent": "以清楚的阅读层级承载长内容和关联操作。",
+      "tags": [
+        "阅读",
+        "文章",
+        "详情",
+        "内容",
+        "content"
+      ],
+      "document": "ideas/layout/content-detail.md",
+      "source_ids": [
+        "S01",
+        "S09"
+      ],
+      "resource_ids": [
+        "footer-design",
+        "refero-styles",
+        "awesome-design-md"
+      ],
+      "origin": "editorial_synthesis",
+      "status": "reference_design",
+      "updated_at": "2026-12-02"
+    },
+    {
+      "id": "INT-01",
+      "title": "上下文详情",
+      "category": "interaction",
+      "intent": "查看详情时保留列表位置、筛选与返回路径。",
+      "tags": [
+        "详情",
+        "抽屉",
+        "列表",
+        "后台",
+        "drawer"
+      ],
+      "document": "ideas/interaction/contextual-detail.md",
+      "source_ids": [
+        "S06"
+      ],
+      "resource_ids": [
+        "radix-ui",
+        "shadcn-ui"
+      ],
+      "origin": "editorial_synthesis",
+      "status": "reference_design",
+      "updated_at": "2026-12-02"
+    },
+    {
+      "id": "INT-02",
+      "title": "共享元素过渡",
+      "category": "interaction",
+      "intent": "让同一对象在列表与详情间保持视觉连续。",
+      "tags": [
+        "动效",
+        "转场",
+        "连续",
+        "卡片",
+        "motion"
+      ],
+      "document": "ideas/interaction/shared-element.md",
+      "source_ids": [
+        "S03",
+        "S06"
+      ],
+      "resource_ids": [
+        "app-animation-tutorial",
+        "motion"
+      ],
+      "origin": "editorial_synthesis",
+      "status": "reference_design",
+      "updated_at": "2026-12-02"
+    },
+    {
+      "id": "INT-03",
+      "title": "命令与搜索",
+      "category": "interaction",
+      "intent": "从统一入口搜索内容并执行常用命令。",
+      "tags": [
+        "搜索",
+        "命令",
+        "快捷键",
+        "效率",
+        "search"
+      ],
+      "document": "ideas/interaction/command-search.md",
+      "source_ids": [
+        "S06",
+        "S10"
+      ],
+      "resource_ids": [
+        "cmdk"
+      ],
+      "origin": "editorial_synthesis",
+      "status": "reference_design",
+      "updated_at": "2026-12-02"
+    },
+    {
+      "id": "INT-04",
+      "title": "可编辑集合",
+      "category": "interaction",
+      "intent": "通过排序、增删和撤销维护用户自己的集合。",
+      "tags": [
+        "排序",
+        "拖拽",
+        "集合",
+        "编辑",
+        "reorder"
+      ],
+      "document": "ideas/interaction/editable-collection.md",
+      "source_ids": [
+        "S06",
+        "S10"
+      ],
+      "resource_ids": [
+        "dnd-kit"
+      ],
+      "origin": "editorial_synthesis",
+      "status": "reference_design",
+      "updated_at": "2026-12-02"
+    },
+    {
+      "id": "INT-05",
+      "title": "分步任务表单",
+      "category": "interaction",
+      "intent": "把复杂任务分成能保存、返回和恢复的步骤。",
+      "tags": [
+        "表单",
+        "分步",
+        "注册",
+        "流程",
+        "form"
+      ],
+      "document": "ideas/interaction/progressive-form.md",
+      "source_ids": [
+        "S06"
+      ],
+      "resource_ids": [
+        "shadcn-ui"
+      ],
+      "origin": "editorial_synthesis",
+      "status": "reference_design",
+      "updated_at": "2026-12-02"
+    },
+    {
+      "id": "INT-06",
+      "title": "异步反馈闭环",
+      "category": "interaction",
+      "intent": "让耗时操作的进度、失败、恢复和完成都可理解。",
+      "tags": [
+        "加载",
+        "反馈",
+        "异步",
+        "错误",
+        "AI",
+        "loading"
+      ],
+      "document": "ideas/interaction/feedback-loop.md",
+      "source_ids": [
+        "S07",
+        "S10"
+      ],
+      "resource_ids": [
+        "sonner",
+        "beautiful-ui"
+      ],
+      "origin": "editorial_synthesis",
+      "status": "reference_design",
+      "updated_at": "2026-12-02"
+    },
+    {
+      "id": "DAT-01",
+      "title": "指标概览与微趋势",
+      "category": "data",
+      "intent": "让当前值、比较基准和小趋势同时可读。",
+      "tags": [
+        "指标",
+        "趋势",
+        "看板",
+        "KPI",
+        "dashboard"
+      ],
+      "document": "ideas/data/metric-overview.md",
+      "source_ids": [
+        "S02",
+        "S12",
+        "S13"
+      ],
+      "resource_ids": [
+        "recharts"
+      ],
+      "origin": "editorial_synthesis",
+      "status": "reference_design",
+      "updated_at": "2026-12-02"
+    },
+    {
+      "id": "DAT-02",
+      "title": "比较与目标",
+      "category": "data",
+      "intent": "在一致尺度上比较数值并解释是否达到目标。",
+      "tags": [
+        "比较",
+        "目标",
+        "图表",
+        "柱状",
+        "chart"
+      ],
+      "document": "ideas/data/comparison-goal.md",
+      "source_ids": [
+        "S02",
+        "S13"
+      ],
+      "resource_ids": [
+        "recharts"
+      ],
+      "origin": "editorial_synthesis",
+      "status": "reference_design",
+      "updated_at": "2026-12-02"
+    },
+    {
+      "id": "DAT-03",
+      "title": "趋势探索",
+      "category": "data",
+      "intent": "用时间范围、焦点序列和明细查询解释变化。",
+      "tags": [
+        "趋势",
+        "折线",
+        "时间",
+        "图表",
+        "trend"
+      ],
+      "document": "ideas/data/trend-explorer.md",
+      "source_ids": [
+        "S02",
+        "S12",
+        "S13"
+      ],
+      "resource_ids": [
+        "recharts"
+      ],
+      "origin": "editorial_synthesis",
+      "status": "reference_design",
+      "updated_at": "2026-12-02"
+    },
+    {
+      "id": "DAT-04",
+      "title": "组成与转化",
+      "category": "data",
+      "intent": "解释整体由什么组成，以及流程中数量如何变化。",
+      "tags": [
+        "占比",
+        "漏斗",
+        "转化",
+        "组成",
+        "funnel"
+      ],
+      "document": "ideas/data/composition-flow.md",
+      "source_ids": [
+        "S02",
+        "S13"
+      ],
+      "resource_ids": [
+        "recharts"
+      ],
+      "origin": "editorial_synthesis",
+      "status": "reference_design",
+      "updated_at": "2026-12-02"
+    },
+    {
+      "id": "DAT-05",
+      "title": "活动矩阵",
+      "category": "data",
+      "intent": "用有序格点发现周期、活跃程度与缺失记录。",
+      "tags": [
+        "热力图",
+        "日历",
+        "活动",
+        "习惯",
+        "matrix"
+      ],
+      "document": "ideas/data/activity-matrix.md",
+      "source_ids": [
+        "S02"
+      ],
+      "resource_ids": [
+        "recharts"
+      ],
+      "origin": "editorial_synthesis",
+      "status": "reference_design",
+      "updated_at": "2026-12-02"
+    },
+    {
+      "id": "DAT-06",
+      "title": "实时监测",
+      "category": "data",
+      "intent": "让实时状态可追踪，同时保留暂停与历史检查能力。",
+      "tags": [
+        "实时",
+        "监测",
+        "告警",
+        "直播",
+        "live"
+      ],
+      "document": "ideas/data/live-monitor.md",
+      "source_ids": [
+        "S02"
+      ],
+      "resource_ids": [
+        "recharts"
+      ],
+      "origin": "editorial_synthesis",
+      "status": "reference_design",
+      "updated_at": "2026-12-02"
+    },
+    {
+      "id": "VIS-01",
+      "title": "语义配色",
+      "category": "visual",
+      "intent": "用颜色角色连接品牌方向、内容与状态。",
+      "tags": [
+        "配色",
+        "主题",
+        "颜色",
+        "color",
+        "tokens"
+      ],
+      "document": "ideas/visual/visual-palette.md",
+      "source_ids": [
+        "S08",
+        "S11",
+        "S12",
+        "S14",
+        "S15",
+        "S16"
+      ],
+      "resource_ids": [
+        "refero-styles"
+      ],
+      "origin": "editorial_synthesis",
+      "status": "reference_design",
+      "updated_at": "2026-12-02"
+    },
+    {
+      "id": "VIS-02",
+      "title": "排版与密度",
+      "category": "visual",
+      "intent": "按阅读任务调整字体层级、行长与信息密度。",
+      "tags": [
+        "字体",
+        "排版",
+        "密度",
+        "阅读",
+        "type"
+      ],
+      "document": "ideas/visual/type-density.md",
+      "source_ids": [
+        "S01",
+        "S12",
+        "S13",
+        "S16"
+      ],
+      "resource_ids": [
+        "refero-styles"
+      ],
+      "origin": "editorial_synthesis",
+      "status": "reference_design",
+      "updated_at": "2026-12-02"
+    },
+    {
+      "id": "VIS-03",
+      "title": "表面与层级",
+      "category": "visual",
+      "intent": "通过底色、边界与层叠表达分组和空间关系。",
+      "tags": [
+        "层级",
+        "卡片",
+        "表面",
+        "暗色",
+        "surface"
+      ],
+      "document": "ideas/visual/surface-hierarchy.md",
+      "source_ids": [
+        "S01",
+        "S05",
+        "S12",
+        "S13"
+      ],
+      "resource_ids": [
+        "shadcn-ui"
+      ],
+      "origin": "editorial_synthesis",
+      "status": "reference_design",
+      "updated_at": "2026-12-02"
+    },
+    {
+      "id": "VIS-04",
+      "title": "行动入口层级",
+      "category": "visual",
+      "intent": "让主要行动、替代行动和危险操作有清楚的顺序。",
+      "tags": [
+        "按钮",
+        "CTA",
+        "行动",
+        "转化",
+        "action"
+      ],
+      "document": "ideas/visual/action-hierarchy.md",
+      "source_ids": [
+        "S01",
+        "S12",
+        "S14",
+        "S15",
+        "S16"
+      ],
+      "resource_ids": [
+        "cta-gallery"
+      ],
+      "origin": "editorial_synthesis",
+      "status": "reference_design",
+      "updated_at": "2026-12-02"
+    },
+    {
+      "id": "VIS-05",
+      "title": "动效节奏",
+      "category": "visual",
+      "intent": "用少量有目的的运动解释状态与位置变化。",
+      "tags": [
+        "动效",
+        "节奏",
+        "反馈",
+        "过渡",
+        "motion"
+      ],
+      "document": "ideas/visual/motion-hierarchy.md",
+      "source_ids": [
+        "S03",
+        "S06",
+        "S07"
+      ],
+      "resource_ids": [
+        "emil-skills",
+        "motion"
+      ],
+      "origin": "editorial_synthesis",
+      "status": "reference_design",
+      "updated_at": "2026-12-02"
+    },
+    {
+      "id": "VIS-06",
+      "title": "空状态与首次引导",
+      "category": "visual",
+      "intent": "在没有内容或首次访问时说明价值与下一步。",
+      "tags": [
+        "空状态",
+        "引导",
+        "首次",
+        "上手",
+        "empty"
+      ],
+      "document": "ideas/visual/empty-onboarding.md",
+      "source_ids": [
+        "S05"
+      ],
+      "resource_ids": [
+        "shadcn-ui"
+      ],
+      "origin": "editorial_synthesis",
+      "status": "reference_design",
+      "updated_at": "2026-12-02"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "saas-dashboard",
+      "title": "SaaS 后台与业务看板",
+      "idea_ids": [
+        "LAY-02",
+        "INT-01",
+        "DAT-01",
+        "DAT-02",
+        "INT-06",
+        "VIS-02"
+      ],
+      "document": "recipes/saas-dashboard.md",
+      "intent": "运营人员高频查看、定位异常并处理记录。"
+    },
+    {
+      "id": "product-landing",
+      "title": "产品介绍与营销页",
+      "idea_ids": [
+        "LAY-01",
+        "LAY-05",
+        "VIS-04",
+        "VIS-01",
+        "VIS-02"
+      ],
+      "document": "recipes/product-landing.md",
+      "intent": "首次访问者理解产品价值并选择下一步。"
+    },
+    {
+      "id": "knowledge-library",
+      "title": "知识库与资源导航",
+      "idea_ids": [
+        "LAY-03",
+        "LAY-06",
+        "INT-03",
+        "VIS-02",
+        "VIS-06"
+      ],
+      "document": "recipes/knowledge-library.md",
+      "intent": "用户通过检索和阅读把资料转化为当前任务的依据。"
+    },
+    {
+      "id": "ai-creation",
+      "title": "AI 生成与创作工具",
+      "idea_ids": [
+        "LAY-04",
+        "INT-06",
+        "INT-04",
+        "VIS-03",
+        "VIS-06"
+      ],
+      "document": "recipes/ai-creation.md",
+      "intent": "用户从输入到生成结果，反复编辑并保留版本。"
+    },
+    {
+      "id": "content-product",
+      "title": "内容与会员产品",
+      "idea_ids": [
+        "LAY-06",
+        "LAY-05",
+        "INT-05",
+        "VIS-02",
+        "VIS-04"
+      ],
+      "document": "recipes/content-product.md",
+      "intent": "用户发现内容、阅读样例并完成订阅或收藏。"
+    },
+    {
+      "id": "personal-tracker",
+      "title": "个人记录与习惯工具",
+      "idea_ids": [
+        "LAY-02",
+        "DAT-05",
+        "DAT-03",
+        "INT-04",
+        "VIS-01"
+      ],
+      "document": "recipes/personal-tracker.md",
+      "intent": "用户低成本记录、查看周期并调整自己的目标。"
+    }
+  ]
+}

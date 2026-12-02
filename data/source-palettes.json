@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-02",
+  "reviewed_images": 1,
+  "total_images": 10,
+  "palettes": [
+    {
+      "id": "source-paper",
+      "name": "Paper",
+      "origin": "source_transcription",
+      "source_id": "S08",
+      "image_index": 1,
+      "reviewed_at": "2026-12-02",
+      "base": "#F9F5EE",
+      "scale": {
+        "50": "#EFEDE9",
+        "100": "#E5E1DD",
+        "200": "#D4D0CB",
+        "300": "#C1BDB7",
+        "400": "#A8A49E",
+        "500": "#8E8A84",
+        "600": "#75726C",
+        "700": "#5B5853",
+        "800": "#423F3B",
+        "900": "#2B2925",
+        "950": "#1E1C19"
+      },
+      "verification": "已对照原始图片中印刷的HEX逐项人工读取；未从像素推算，未复核原图的对比度声明。",
+      "note": "这是中性色阶，不是完整语义主题；文字、强调与状态角色需结合项目另行分配。"
+    }
+  ]
+}

@@ -23,3 +23,11 @@
 - 同步更新首页导航，检查相对链接能在 GitHub 打开。
 
 资源页面可访问并不代表完成兼容性、可访问性或效果测试。标注具体做过的检查，便于后续复核。
+
+## 维护可复用想法
+
+每个想法使用稳定 ID（LAY/INT/DAT/VIS），记录意图、适用边界、结构、状态、可调参数、三种项目变体、AI brief 与验收点。新增卡片后同步 `data/ideas.json`，检查 `source_ids` 和 `resource_ids` 可追溯；组合方案只引用已有 ID。
+
+配色的编辑示例保存在 `data/palettes.json`，来源转录保存在 `data/source-palettes.json`。对比度记录只说明实际计算的组合，不扩展成整页合规结论。
+
+修改后运行 `python3 scripts/build_gallery.py`，将生成的 `web/catalog.js` 一起提交。抽查浏览页中的筛选、卡片详情、多选和导出，以及脚本生成文件的跨项目链接。
