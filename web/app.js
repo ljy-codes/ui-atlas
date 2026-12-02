@@ -51,8 +51,14 @@ function notify(message) {
 }
 function renderCards() {
   const terms = $("search").value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
-  const items = atlas.ideas.filter(i => (category === "all" || i.category === category) && (!terms.length || terms.some(t => `${i.id} ${i.title} ${i.intent} ${i.tags.join(" ")}`.toLocaleLowerCase().includes(t))));
-  $("grid").innerHTML = items.map(i => `<article class="idea-card${selected.has(i.id) ? " chosen" : ""}" data-card="${i.id}"><div class="preview ${i.category}" aria-hidden="true">${preview(i.id)}</div><div class="card-content"><div class="card-meta"><span>${i.id}</span><span>${escape(atlas.categories[i.category])}</span></div><h3>${escape(i.title)}</h3><p>${escape(i.intent)}</p><div class="tags">${i.tags.slice(0,3).map(t=>`<span>${escape(t)}</span>`).join("")}</div><div class="card-actions"><button class="detail-button" data-detail="${i.id}" aria-label="查看${escape(i.title)}规则">查看完整规则 ↗</button><label class="choose"><input type="checkbox" data-pick="${i.id}" ${selected.has(i.id)?"checked":""} aria-label="选择${escape(i.title)}">加入项目</label></div></div></article>`).join("");
+  const items = atlas.ideas.filter(i => {
+    if (category !== "all" && i.category !== category) return false;
+    if (!terms.length) return true;
+    const meta = `${i.id} ${i.title} ${i.intent} ${i.tags.join(" ")}`.toLocaleLowerCase();
+    const body = (i.body || "").toLocaleLowerCase();
+    return terms.some(t => meta.includes(t) || body.includes(t));
+  });
+  $("grid").innerHTML = items.map(i => `<article class="idea-card${selected.has(i.id) ? " chosen" : ""}" data-card="${i.id}"><div class="preview ${i.category}" aria-hidden="true">${preview(i.id)}</div><div class="card-content"><div class="card-meta"><span>${i.id}</span><span>${escape(atlas.categories[i.category])}</span></div><h3>${escape(i.title)}</h3><p>${escape(i.intent)}</p><div class="tags">${i.tags.slice(0,3).map(t=>`<span>${escape(t)}</span>`).join("")}</div><div class="card-actions"><button class="detail-button" data-detail="${i.id}" aria-label="查看${escape(i.title)}规则">查看完整规则 →</button><label class="choose"><input type="checkbox" data-pick="${i.id}" ${selected.has(i.id)?"checked":""} aria-label="选择${escape(i.title)}">加入项目</label></div></div></article>`).join("");
   $("result-count").textContent = `${items.length} / ${atlas.ideas.length} 个想法`;
   $("empty").hidden = items.length > 0;
 }
@@ -62,6 +68,7 @@ function syncSelection() {
   $("selected-count").textContent = selected.size ? `已选择 ${selected.size} 个想法` : "还没有选择想法";
   $("selected-ids").textContent = selected.size ? Array.from(selected).join(" · ") : "从一张卡片开始，组合你的项目。";
   $("clear").disabled = $("export").disabled = selected.size === 0;
+  $("selection-bar").hidden = selected.size === 0;
   if (activeIdea) $("detail-select").textContent = selected.has(activeIdea.id) ? "从项目中移除" : "加入我的项目 ＋";
 }
 function toggle(id) { selected.has(id) ? selected.delete(id) : selected.add(id); syncSelection(); }
@@ -82,6 +89,18 @@ function markdown(text, idea) {
     const line = lines[n];
     if (/^```/.test(line)) { closeList(); closeTable(); if(code!==null){html += `<pre><code>${escape(code.join("\n"))}</code></pre>`;code=null;}else code=[]; continue; }
     if(code!==null){code.push(line);continue;}
+    if (/^( {4}|\t)/.test(line)) {
+      closeList(); closeTable();
+      const buf = [line.replace(/^( {4}|\t)/, "")];
+      while (n + 1 < lines.length) {
+        const next = lines[n + 1];
+        if (/^( {4}|\t)/.test(next)) { buf.push(next.replace(/^( {4}|\t)/, "")); n++; }
+        else if (!next.trim() && n + 2 < lines.length && /^( {4}|\t)/.test(lines[n + 2])) { buf.push(""); n++; }
+        else break;
+      }
+      html += `<pre><code>${escape(buf.join("\n"))}</code></pre>`;
+      continue;
+    }
     if(line.trim().startsWith("|")){
       closeList();
       const cells=line.trim().replace(/^\||\|$/g,"").split("|").map(t=>t.trim());
@@ -99,11 +118,20 @@ function markdown(text, idea) {
   }
   closeList();closeTable();if(code!==null)html+=`<pre>${escape(code.join("\n"))}</pre>`;return html;
 }
+function detailBody(idea) {
+  const lines = idea.body.split("\n");
+  let start = 0;
+  if (/^# /.test(lines[start] || "")) start++;
+  while (start < lines.length && !lines[start].trim()) start++;
+  if (/^\[返回首页\]/.test(lines[start] || "")) start++;
+  while (start < lines.length && !lines[start].trim()) start++;
+  return lines.slice(start).filter(line => !/^\[返回首页\]/.test(line)).join("\n");
+}
 function showDetail(id) {
   activeIdea = atlas.ideas.find(i=>i.id===id);
   $("detail-id").textContent = `${id} / ${atlas.categories[activeIdea.category]}`;
   $("detail-title").textContent = activeIdea.title;
-  $("detail-body").innerHTML = markdown(activeIdea.body,activeIdea);
+  $("detail-body").innerHTML = markdown(detailBody(activeIdea),activeIdea);
   syncSelection(); $("detail").showModal(); $("detail").scrollTop=0;
 }
 function portableBody(idea) {
@@ -115,6 +143,7 @@ function portableBody(idea) {
   for(const line of body.split("\n")){
     if(line.startsWith("```")){inCode=!inCode;lines.push(line);continue;}
     if(!inCode&&line.startsWith("# "))continue;
+    if(!inCode&&/^\[返回首页\]/.test(line))continue;
     lines.push(!inCode&&/^#{2,5} /.test(line)?"#"+line:line);
   }
   return lines.join("\n").trim();
@@ -132,7 +161,7 @@ async function copyText(text, fallback) {
 function renderPalettes() {
   $("palette-grid").innerHTML=atlas.palettes.map(p=>{
     const t=p.tokens;
-    return `<article class="palette-card"><h3>${escape(p.name)}</h3><p>${escape(p.description)}</p><div class="color-strip" aria-hidden="true">${Object.values(t).map(c=>`<span style="background:${escape(c)}"></span>`).join("")}</div><div class="palette-sample" style="background:${t.background};color:${t.text};border-color:${t.border}"><small style="color:${t.muted}">PROJECT PREVIEW</small><strong>为内容留出空间</strong><span style="color:${t.muted}">以角色组织颜色，让主要行动清晰。</span><br><span class="palette-example-action" style="background:${t.accent};color:${t.on_accent}">主要行动 →</span></div><button class="secondary" data-palette="${escape(p.id)}">查看与复制变量</button></article>`;
+    return `<article class="palette-card"><h3>${escape(p.name)} <span class="palette-badge">${p.contrasts.length} 组对比度</span></h3><p>${escape(p.description)}</p><div class="color-strip" aria-hidden="true">${Object.values(t).map(c=>`<span style="background:${escape(c)}"></span>`).join("")}</div><div class="palette-sample" style="background:${t.background};color:${t.text};border-color:${t.border}"><small style="color:${t.muted}">PROJECT PREVIEW</small><strong>为内容留出空间</strong><span style="color:${t.muted}">以角色组织颜色，让主要行动清晰。</span><br><span class="palette-example-action" style="background:${t.accent};color:${t.on_accent}">主要行动 →</span></div><button class="secondary" data-palette="${escape(p.id)}">查看与复制变量</button></article>`;
   }).join("");
 }
 if (!atlas) {
@@ -148,12 +177,14 @@ if (!atlas) {
   $("detail-select").addEventListener("click",()=>toggle(activeIdea.id));
   document.querySelectorAll("[data-close]").forEach(b=>b.addEventListener("click",()=>$(b.dataset.close).close()));
   $("clear").addEventListener("click",()=>{selected.clear();syncSelection();notify("已清空选择。");});
-  $("load-recipe").addEventListener("click",()=>{const r=atlas.recipes.find(r=>r.id===$("recipe").value);if(!r){notify("先选择一个项目组合。");return;}selected.clear();r.idea_ids.forEach(id=>selected.add(id));syncSelection();notify(`已载入「${r.title}」，可继续调整选择。`);});
+  $("load-recipe").addEventListener("click",()=>{const r=atlas.recipes.find(r=>r.id===$("recipe").value);if(!r){notify("先选择一个项目组合。");return;}category="all";$("search").value="";document.querySelectorAll("[data-category]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.category==="all"));renderCards();selected.clear();r.idea_ids.forEach(id=>selected.add(id));syncSelection();$("library").scrollIntoView({behavior:"smooth",block:"start"});notify(`已载入「${r.title}」，可继续调整选择。`);});
   $("export").addEventListener("click",()=>{$("brief-output").value=composeBrief();$("brief").showModal();});
   ["project","stack","platform"].forEach(id=>$(id).addEventListener("input",()=>{$("brief-output").value=composeBrief();}));
   $("copy").addEventListener("click",()=>copyText($("brief-output").value,$("brief-output")));
   $("download").addEventListener("click",()=>{const blob=new Blob([$("brief-output").value],{type:"text/markdown;charset=utf-8"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="UI_BRIEF.md";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);notify("项目说明已准备下载。");});
-  $("palette-grid").addEventListener("click",e=>{const b=e.target.closest("[data-palette]");if(!b)return;const p=atlas.palettes.find(p=>p.id===b.dataset.palette);$("palette-title").textContent=p.name;$("palette-code").value=":root {\n"+Object.entries(p.tokens).map(([k,v])=>`  --color-${k.replaceAll("_","-")}: ${v};`).join("\n")+"\n}";$("palette-dialog").showModal();});
+  $("palette-grid").addEventListener("click",e=>{const b=e.target.closest("[data-palette]");if(!b)return;const p=atlas.palettes.find(p=>p.id===b.dataset.palette);$("palette-title").textContent=p.name;$("palette-code").value=":root {\n"+Object.entries(p.tokens).map(([k,v])=>`  --color-${k.replaceAll("_","-")}: ${v};`).join("\n")+"\n}";$("palette-notes").innerHTML=`<p class="palette-note-title">已计算的文字对比度</p><ul>${p.contrasts.map(c=>`<li><code>${escape(c.foreground_token)}</code> / <code>${escape(c.background_token)}</code>：<b>${c.ratio}:1</b>（门槛 ${c.minimum}:1，${c.passes?"通过":"未通过"}）</li>`).join("")}</ul><p class="palette-note-title">使用边界</p><ul>${(p.usage_notes||[]).map(n=>`<li>${escape(n)}</li>`).join("")}</ul>`;$("palette-dialog").showModal();});
   $("palette-copy").addEventListener("click",()=>copyText($("palette-code").value,$("palette-code")));
+  const stats = {ideas: atlas.ideas.length, recipes: atlas.recipes.length, dimensions: Object.keys(atlas.categories).length};
+  document.querySelectorAll("[data-stat]").forEach(el => { if (stats[el.dataset.stat] != null) el.textContent = stats[el.dataset.stat]; });
   renderCards();renderPalettes();syncSelection();
 }

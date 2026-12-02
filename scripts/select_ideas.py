@@ -27,6 +27,8 @@ def portable_markdown(idea):
             in_code = not in_code
         if not in_code and line.startswith("# "):
             continue  # The enclosing brief already supplies this card's title.
+        if not in_code and re.match(r"\[返回首页\]", line):
+            continue  # Drop the card's local navigation line.
         if not in_code and re.match(r"#{2,5} ", line):
             line = "#" + line
         lines.append(line)
