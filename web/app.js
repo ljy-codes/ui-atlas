@@ -40,6 +40,9 @@ function preview(id) {
     "VIS-04": windowFrame('<div style="font-size:12px;margin:12px 0">准备好进入下一步了吗？</div><div class="mini-cols" style="align-items:center"><span class="mini-btn" style="font-size:9px">创建项目 →</span><span style="margin-top:8px">查看示例</span></div>'),
     "VIS-05": '<div style="width:210px"><div style="display:flex;align-items:center;gap:20px"><span class="mini-dot"></span><div style="flex:1;border-top:1px dashed #8e9c86"></div><span class="mini-dot" style="width:40px;height:40px;background:#749068"></span></div><div style="display:flex;justify-content:space-between;margin-top:16px;font-size:9px"><span>触发</span><span>延续</span><span>落位</span></div></div>',
     "VIS-06": windowFrame('<div style="text-align:center"><div style="font-size:22px;color:#9bad93">⊕</div><div style="margin:7px 0;font-size:10px">你的第一份收藏，从这里开始</div><span class="mini-btn">添加第一条 →</span></div>')
+    ,"VIS-07": '<div style="width:210px"><div style="display:flex;align-items:center;gap:10px"><div class="mini-box" style="transform:rotate(-4deg)">拖动我</div><span style="font-size:20px;color:#78936f">↝</span><div class="mini-box" style="transform:rotate(3deg);border-color:#78936f">放这里</div></div><div class="bar accent" style="margin:18px auto 0;width:55%"></div></div>'
+    ,"VIS-08": '<div class="surface-demo" style="filter:drop-shadow(0 5px 8px #344c3322)"><i style="background:#cedbd0"></i><i style="background:#dbe8e0;backdrop-filter:blur(5px)"></i><i style="background:#f5fcf2aa;border-color:#bad0bf"><span style="display:block;text-align:center;padding-top:25px;font-size:11px;color:#3c6547">depth</span></i></div>'
+    ,"RES-01": windowFrame('<div style="display:flex;gap:5px;flex-wrap:wrap"><span class="mini-pill">设计系统</span><span class="mini-pill">审查</span><span class="mini-pill">图解</span><span class="mini-pill">动效</span></div><div style="margin-top:15px">选择一个主 Skill →</div><div class="mini-btn">生成项目说明</div>')
   };
   return previews[id] || windowFrame(bars);
 }

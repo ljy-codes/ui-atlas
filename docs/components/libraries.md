@@ -1,6 +1,6 @@
 # 组件库与动效资源
 
-[返回首页](../../README.md) · 更新日期：2026-12-02
+[返回首页](../../README.md) · 更新日期：2026-12-03
 
 用成熟资源建立具体参考，再根据产品目标选择组件。以下站点来自[余小财的资源帖](https://x.com/Huahuazo/status/2127869596157739027)，定位以官网本次可读取的说明为准。
 
@@ -13,8 +13,9 @@
 | [Rare UI](https://www.rareui.com/) | React 动效组件集合，官网说明可通过 shadcn CLI 或 MCP 获取组件。 | 官网核验；尚未在本项目集成。 |
 | [Transitions](https://transitions.dev/) | UI 转场资源库，并提供组件构建、Motion Agent、Skill 等入口；适合研究交互反馈和过渡细节。 | 官网核验；页面同时列有免费入口与 Pro 内容。 |
 | [shadcn/ui](https://ui.shadcn.com/) | 可组合、可定制的组件与设计系统基础，提供组件、区块和文档入口。 | 官网核验；尚未在本项目集成。 |
+| [Glisse](https://github.com/0kzh/glisse) | 面向 React 的 Liquid Glass 组件，原帖提到折射、边缘高光、WebGL 与 AI Skill 入口。 | 上游仓库可访问；未安装、运行或基准测试，效果与兼容性待核验。 |
 
-核验状态的含义：**官网核验**表示已读取官网定位，**原帖提及，待核验**仅表示发现了线索。本次五个站点均已获取官网信息；Beautiful UI 目前只核实首页简介。官网说明不等于本项目的兼容性或运行测试结果。
+核验状态的含义：**官网核验**表示已读取官网定位，**原帖提及，待核验**仅表示发现了线索。前五个站点已获取官网信息；Beautiful UI 只核实首页简介。Glisse 只核对上游仓库可访问性。官网说明不等于本项目的兼容性或运行测试结果。
 
 ## 如何选择
 
@@ -31,4 +32,6 @@
 ## 来源
 
 - [原帖：余小财的五个 UI 资源站](https://x.com/Huahuazo/status/2127869596157739027)
-- 一手核验：上表所链接的各项目官网。Beautiful UI 通过官网首页标题和 description 核验；其他站点已读取官网正文。
+- [S18 · Glisse Liquid Glass React 组件库](https://x.com/ai_suxiaole/status/2128112172077363677)；完整边界见[来源页](../../sources/x/S18.md)。
+- 透明表面与性能约束的跨项目规则见 [VIS-08 · 光学与空间层级](../../ideas/visual/optical-spatial-layer.md)。
+- 一手核验：前五个站点读取官网；Glisse 只通过 GitHub API 确认仓库可访问。

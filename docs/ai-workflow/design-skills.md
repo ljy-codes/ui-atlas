@@ -1,6 +1,6 @@
 # AI 设计 Skills 与知识资源
 
-[返回首页](../../README.md) · 更新日期：2026-12-02
+[返回首页](../../README.md) · 更新日期：2026-12-03
 
 以下六个项目来自[MX狗哥的设计资源帖](https://x.com/RachidSettas/status/2127427890119606298)。已通过 GitHub 官方 API 核验仓库信息并读取项目文档；这里只做资源整理，尚未安装或运行。
 
@@ -17,6 +17,22 @@
 
 Canvas Design 的输出面向静态视觉。Web UI 项目还需要处理可交互状态、响应式布局与可访问性。Awesome DESIGN.md 是参考资料集合，使用时应阅读具体规范的来源和适用场景。
 
+## 按阶段选择，而不是全量安装
+
+[S20 的十项开源设计 Skills 清单](../../sources/x/S20.md)补充了设计知识、视觉审查、架构图、交互工程和演示输出等方向。选择规则已整理为 [RES-01 · AI 设计 Skill 选择链](../../ideas/workflow/ai-design-skill-chain.md)：每次只选择一个主 Skill，先读取现有项目，再输出 DESIGN.md、审查报告、修改清单或可审阅演示。
+
+可先按任务定位：
+
+| 当前任务 | 候选方向 | 交付物 |
+| --- | --- | --- |
+| 建立视觉方向与设计变量 | UI UX Pro Max、Awesome DESIGN.md | 项目自己的 DESIGN.md |
+| 减少模板感与审查层次 | Hallmark、[Impeccable](https://github.com/pbakaus/impeccable)、[Taste Skill](https://github.com/Leonxlnx/taste-skill) | 有依据的问题清单与修改建议 |
+| 交互和动效实现 | Emil Kowalski Skills | 状态、焦点与减弱动态效果方案 |
+| 解释架构或流程 | [Archify](https://github.com/tt-a1i/archify)、[Diagram Design](https://github.com/cathrynlavery/diagram-design) | 可阅读的架构图或信息图 |
+| 汇报和演示 | [Frontend Slides](https://github.com/zarazhangrui/frontend-slides) | 与生产代码分开的 HTML 演示 |
+
+网站复刻类资源只在有明确授权和内容边界时使用。仓库可访问、原帖星数、推荐排序和 Skill 的实际输出质量是不同事实；安装、依赖和项目兼容性仍需逐项核验。
+
 ## 建议工作流
 
 1. **写清产品需求。** 记录目标用户、核心任务、内容与品牌约束。
@@ -30,4 +46,5 @@ Canvas Design 的输出面向静态视觉。Web UI 项目还需要处理可交�
 ## 来源
 
 - [原帖：MX狗哥整理的六个设计资源](https://x.com/RachidSettas/status/2127427890119606298)
+- [S20 · GitHub 开源设计 Skills 十项](https://x.com/double_burger_2/status/2127999848616276429)；各仓库可访问性已记录在[来源页](../../sources/x/S20.md)。
 - 一手核验：上表所链接的 GitHub 仓库 README；Canvas Design 另读取了官方 `SKILL.md`。

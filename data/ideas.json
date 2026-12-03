@@ -1,11 +1,12 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "categories": {
     "layout": "布局与页面",
     "interaction": "交互与状态",
     "data": "数据表达",
-    "visual": "视觉规则"
+    "visual": "视觉规则",
+    "workflow": "AI 工作流与资源"
   },
   "ideas": [
     {
@@ -603,6 +604,85 @@
       "origin": "editorial_synthesis",
       "status": "reference_design",
       "updated_at": "2026-12-02"
+    },
+    {
+      "id": "VIS-07",
+      "title": "物理微交互",
+      "category": "visual",
+      "intent": "用弹性、磁吸、阈值和材质反馈解释输入与状态变化。",
+      "tags": [
+        "物理感",
+        "弹性",
+        "磁吸",
+        "阈值",
+        "反馈"
+      ],
+      "document": "ideas/visual/physical-microinteraction.md",
+      "source_ids": [
+        "S17"
+      ],
+      "resource_ids": [
+        "motion"
+      ],
+      "origin": "editorial_synthesis",
+      "status": "reference_design",
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "VIS-08",
+      "title": "光学与空间层级",
+      "category": "visual",
+      "intent": "用折射、景深、视差和光流辅助表达层级与对象关系。",
+      "tags": [
+        "液态玻璃",
+        "折射",
+        "景深",
+        "视差",
+        "WebGL"
+      ],
+      "document": "ideas/visual/optical-spatial-layer.md",
+      "source_ids": [
+        "S18",
+        "S19"
+      ],
+      "resource_ids": [
+        "glisse"
+      ],
+      "origin": "editorial_synthesis",
+      "status": "reference_design",
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "RES-01",
+      "title": "AI 设计 Skill 选择链",
+      "category": "workflow",
+      "intent": "按任务阶段选择设计 Skill，让 AI 获得规则、审查语言和输出边界。",
+      "tags": [
+        "AI",
+        "Skills",
+        "DESIGN.md",
+        "审查",
+        "工作流"
+      ],
+      "document": "ideas/workflow/ai-design-skill-chain.md",
+      "source_ids": [
+        "S20"
+      ],
+      "resource_ids": [
+        "ui-ux-pro-max",
+        "awesome-design-md",
+        "taste-skill",
+        "impeccable",
+        "archify",
+        "diagram-design",
+        "hallmark",
+        "emil-skills",
+        "ai-website-cloner-template",
+        "frontend-slides"
+      ],
+      "origin": "editorial_synthesis",
+      "status": "reference_design",
+      "updated_at": "2026-12-03"
     }
   ],
   "recipes": [
@@ -684,6 +764,19 @@
       ],
       "document": "recipes/personal-tracker.md",
       "intent": "用户低成本记录、查看周期并调整自己的目标。"
+    },
+    {
+      "id": "visual-playground",
+      "title": "视觉实验与 AI 设计工作流",
+      "idea_ids": [
+        "LAY-04",
+        "VIS-07",
+        "VIS-08",
+        "VIS-05",
+        "RES-01"
+      ],
+      "document": "recipes/visual-playground.md",
+      "intent": "适合创意技术展示、AI 生成界面与需要光学/物理反馈的实验项目。"
     }
   ]
 }

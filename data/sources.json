@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02",
-  "submitted_link_count": 17,
+  "updated_at": "2026-12-03",
+  "submitted_link_count": 21,
   "sources": [
     {
       "id": "S01",
@@ -297,6 +297,90 @@
         "VIS-01",
         "VIS-02",
         "VIS-04"
+      ]
+    },
+    {
+      "id": "S17",
+      "title": "UI 界面连续性与物理微交互",
+      "summary": "物理微交互、弹性、磁吸、阈值和材质反馈。",
+      "author": {
+        "name": "Levi 卧云",
+        "handle": "leviwoyun"
+      },
+      "post_id": "2128072993264079065",
+      "url": "https://x.com/leviwoyun/status/2128072993264079065",
+      "submitted_count": 1,
+      "read_method": "fxtwitter_public_api",
+      "reviewed_at": "2026-12-03",
+      "document": "sources/x/S17.md",
+      "media_review": "video_not_reviewed",
+      "related_idea_ids": [
+        "VIS-07",
+        "VIS-05",
+        "INT-04"
+      ]
+    },
+    {
+      "id": "S18",
+      "title": "Glisse Liquid Glass React 组件库",
+      "summary": "Liquid Glass、React 组件、WebGL 与 AI 辅助渐进式改造。",
+      "author": {
+        "name": "苏乐",
+        "handle": "ai_suxiaole"
+      },
+      "post_id": "2128112172077363677",
+      "url": "https://x.com/ai_suxiaole/status/2128112172077363677",
+      "submitted_count": 1,
+      "read_method": "fxtwitter_public_api",
+      "reviewed_at": "2026-12-03",
+      "document": "sources/x/S18.md",
+      "media_review": "post_text_no_media_quoted_video_not_reviewed",
+      "related_idea_ids": [
+        "VIS-08",
+        "VIS-03",
+        "LAY-04"
+      ]
+    },
+    {
+      "id": "S19",
+      "title": "UI 设计 5.0：光学与空间交互",
+      "summary": "光学玻璃、贝塞尔光流、取色镜、空间深度和粒子反馈。",
+      "author": {
+        "name": "Levi 卧云",
+        "handle": "leviwoyun"
+      },
+      "post_id": "2128151449372905974",
+      "url": "https://x.com/leviwoyun/status/2128151449372905974",
+      "submitted_count": 1,
+      "read_method": "fxtwitter_public_api",
+      "reviewed_at": "2026-12-03",
+      "document": "sources/x/S19.md",
+      "media_review": "video_not_reviewed",
+      "related_idea_ids": [
+        "VIS-08",
+        "VIS-05",
+        "VIS-03"
+      ]
+    },
+    {
+      "id": "S20",
+      "title": "GitHub 开源设计 Skills 十项",
+      "summary": "设计系统、视觉审查、架构图、交互工程和演示输出 Skills。",
+      "author": {
+        "name": "Leo",
+        "handle": "double_burger_2"
+      },
+      "post_id": "2127999848616276429",
+      "url": "https://x.com/double_burger_2/status/2127999848616276429",
+      "submitted_count": 1,
+      "read_method": "fxtwitter_public_api",
+      "reviewed_at": "2026-12-03",
+      "document": "sources/x/S20.md",
+      "media_review": "video_not_reviewed",
+      "related_idea_ids": [
+        "RES-01",
+        "LAY-04",
+        "VIS-02"
       ]
     }
   ]

@@ -6,7 +6,7 @@
 
 | 入口 | 用法 |
 | --- | --- |
-| [想法目录](ideas/README.md) | 24 张完整卡片；按任务选取，阅读适用边界与项目变体 |
+| [想法目录](ideas/README.md) | 27 张完整卡片；按任务选取，阅读适用边界与项目变体 |
 | [可视浏览页](index.html) | 克隆或下载仓库后双击 `index.html`；搜索、预览、多选并导出完整说明 |
 | [跨项目使用指南](guides/use-in-project.md) | 把选中的想法带到现有项目，沿用该项目的品牌、组件和技术栈 |
 | [项目说明模板](templates/project-brief.md) / [DESIGN.md 模板](templates/DESIGN.md) | 将参考转成明确的页面、状态、参数与验收条件 |
@@ -23,6 +23,7 @@
 | AI 生成、创作工具 | [AI 工作空间 + 异步反馈 + 可编辑集合](recipes/ai-creation.md) |
 | 内容、会员产品 | [阅读 + 对比决策 + 分步任务](recipes/content-product.md) |
 | 个人记录、习惯工具 | [工作台 + 活动矩阵 + 趋势探索](recipes/personal-tracker.md) |
+| 视觉实验、AI 设计工具 | [AI 工作空间 + 物理交互 + 光学层级 + Skill 选择链](recipes/visual-playground.md) |
 
 每张卡片都有：意图、适用与不适用场景、结构骨架、交互状态、可调参数、三个项目变体、响应式与键盘处理、可复制的 AI brief、验收点及来源。
 
@@ -43,7 +44,7 @@ python3 scripts/select_ideas.py --recipe ai-creation --project "写作助手" > 
 
 ## 来源与配色
 
-累计 **17 个提交链接，去重为 16 篇来源**；其中 6 篇为本轮微信补充资料。另有 **32 个网站、工具与教程资源**，按稳定地址合并重复推荐。
+累计 **21 个提交链接，去重为 20 篇来源**，其中包含 6 篇微信补充资料与 4 篇最新 X 资料。另有 **39 个网站、工具与教程资源**，按稳定地址合并重复推荐。
 
 - [来源账本](sources/README.md)与[微信补充资料](sources/wechat/README.md)：原始出处、摘要、关联卡片和核验范围。
 - [结构化想法](data/ideas.json)、[资源](data/resources.json)、[来源](data/sources.json)：供程序检索与后续扩展使用。
@@ -54,7 +55,7 @@ python3 scripts/select_ideas.py --recipe ai-creation --project "写作助手" > 
 
 ## 专题参考
 
-[组件资源](docs/components/libraries.md) · [交互动效词典](docs/motion/patterns.md) · [图表词典](docs/data-visualization/patterns.md) · [配色整理](docs/foundations/color.md) · [AI 设计工作流](docs/ai-workflow/design-skills.md) · [网站灵感](docs/inspiration/websites.md) · [开源工具](docs/tools/open-source-tools.md)
+[组件资源](docs/components/libraries.md) · [交互动效词典](docs/motion/patterns.md) · [图表词典](docs/data-visualization/patterns.md) · [配色整理](docs/foundations/color.md) · [AI 设计工作流](docs/ai-workflow/design-skills.md) · [X 补充来源](sources/x/README.md) · [网站灵感](docs/inspiration/websites.md) · [开源工具](docs/tools/open-source-tools.md)
 
 ## 继续积累
 

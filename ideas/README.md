@@ -47,3 +47,11 @@
 | VIS-04 | [行动入口层级](visual/action-hierarchy.md) | 让主要行动、替代行动和危险操作有清楚的顺序。 |
 | VIS-05 | [动效节奏](visual/motion-hierarchy.md) | 用少量有目的的运动解释状态与位置变化。 |
 | VIS-06 | [空状态与首次引导](visual/empty-onboarding.md) | 在没有内容或首次访问时说明价值与下一步。 |
+| VIS-07 | [物理微交互](visual/physical-microinteraction.md) | 用弹性、磁吸、阈值和材质反馈解释输入与状态变化。 |
+| VIS-08 | [光学与空间层级](visual/optical-spatial-layer.md) | 用折射、景深、视差和光流辅助表达层级与对象关系。 |
+
+## AI 工作流与资源
+
+| ID | 想法 | 解决的问题 |
+| --- | --- | --- |
+| RES-01 | [AI 设计 Skill 选择链](workflow/ai-design-skill-chain.md) | 按任务阶段选择设计 Skill，让 AI 获得规则、审查语言和输出边界。 |

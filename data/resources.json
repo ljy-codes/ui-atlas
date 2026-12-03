@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "verification_statuses": {
     "official_page_reviewed": "已读官网或上游文档，具体范围见 note",
     "repo_accessible": "上游仓库可访问，未测试",
@@ -596,6 +596,140 @@
         "status": "official_page_reviewed",
         "checked_at": "2026-12-02",
         "note": "博客地址由作者给出；本次已读同作者 X 文章 https://x.com/ZacharyZhang/status/2127945353873768523，博客正文未成功读取。"
+      }
+    },
+    {
+      "id": "glisse",
+      "name": "Glisse",
+      "url": "https://github.com/0kzh/glisse",
+      "kind": "repository",
+      "categories": [
+        "components",
+        "motion",
+        "ai-workflow"
+      ],
+      "source_ids": [
+        "S18"
+      ],
+      "description": "Liquid Glass React 组件与 AI Coding Skill；原帖内容未独立验证。",
+      "verification": {
+        "status": "repo_accessible",
+        "checked_at": "2026-12-03",
+        "note": "GitHub 仓库可访问；未安装、运行或基准测试。"
+      }
+    },
+    {
+      "id": "taste-skill",
+      "name": "taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "kind": "repository",
+      "categories": [
+        "ai-workflow",
+        "visual"
+      ],
+      "source_ids": [
+        "S20"
+      ],
+      "description": "AI 前端版式节奏与视觉克制参考",
+      "verification": {
+        "status": "repo_accessible",
+        "checked_at": "2026-12-03",
+        "note": "GitHub 官方 API 返回 200，未安装或测试。"
+      }
+    },
+    {
+      "id": "impeccable",
+      "name": "impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "kind": "repository",
+      "categories": [
+        "ai-workflow",
+        "visual"
+      ],
+      "source_ids": [
+        "S20"
+      ],
+      "description": "设计词汇、间距、层级和动效审查参考",
+      "verification": {
+        "status": "repo_accessible",
+        "checked_at": "2026-12-03",
+        "note": "GitHub 官方 API 返回 200，未安装或测试。"
+      }
+    },
+    {
+      "id": "archify",
+      "name": "archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "kind": "repository",
+      "categories": [
+        "ai-workflow",
+        "inspiration"
+      ],
+      "source_ids": [
+        "S20"
+      ],
+      "description": "交互式架构图与单页图解参考",
+      "verification": {
+        "status": "repo_accessible",
+        "checked_at": "2026-12-03",
+        "note": "GitHub 官方 API 返回 200，未安装或测试。"
+      }
+    },
+    {
+      "id": "diagram-design",
+      "name": "diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "kind": "repository",
+      "categories": [
+        "ai-workflow",
+        "data-visualization"
+      ],
+      "source_ids": [
+        "S20"
+      ],
+      "description": "编辑风信息图设计参考",
+      "verification": {
+        "status": "repo_accessible",
+        "checked_at": "2026-12-03",
+        "note": "GitHub 官方 API 返回 200，未安装或测试。"
+      }
+    },
+    {
+      "id": "ai-website-cloner-template",
+      "name": "AI Website Cloner Template",
+      "url": "https://github.com/JCodesMore/ai-website-cloner-template",
+      "kind": "repository",
+      "categories": [
+        "ai-workflow",
+        "tools"
+      ],
+      "source_ids": [
+        "S20"
+      ],
+      "description": "网站结构复刻工作流参考，使用前需确认授权",
+      "verification": {
+        "status": "repo_accessible",
+        "checked_at": "2026-12-03",
+        "note": "GitHub 官方 API 返回 200，未安装或测试。"
+      }
+    },
+    {
+      "id": "frontend-slides",
+      "name": "frontend-slides",
+      "url": "https://github.com/zarazhangrui/frontend-slides",
+      "kind": "repository",
+      "categories": [
+        "ai-workflow",
+        "inspiration"
+      ],
+      "source_ids": [
+        "S20"
+      ],
+      "description": "用代码生成 HTML 网页幻灯片参考",
+      "verification": {
+        "status": "repo_accessible",
+        "checked_at": "2026-12-03",
+        "note": "GitHub 官方 API 返回 200，未安装或测试。"
       }
     }
   ]
